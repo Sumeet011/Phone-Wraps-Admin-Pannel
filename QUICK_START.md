@@ -21,7 +21,7 @@
    cp .env.example .env
    
    # Edit .env and set your backend URL
-   # VITE_BACKEND_URL=http://localhost:3000
+   # VITE_BACKEND_URL=http://localhost:4000
    ```
 
 3. **Start Development Server**

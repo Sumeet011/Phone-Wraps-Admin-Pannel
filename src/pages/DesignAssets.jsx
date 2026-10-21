@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from 'react'
+import axios from 'axios'
 import { toast } from 'react-toastify'
 import { assets } from '../assets/assets'
 import api from '../utils/api'
 import API_ENDPOINTS from '../config/api'
 import { DESIGN_ASSET_CATEGORIES } from '../utils/constants'
+import { backendUrl } from '../App'
 
 const DesignAssets = ({ token }) => {
   const [designAssets, setDesignAssets] = useState([])

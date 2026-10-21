@@ -282,7 +282,7 @@ const Add = ({token}) => {
           brandName: brand.brandName,
           models: brand.models.map(model => ({
             modelName: model.modelName,
-            coverCount: 0
+            coverCount: ''
           }))
         }));
         setPhoneBrandData(initialData);
@@ -493,7 +493,7 @@ const Add = ({token}) => {
         setDescription('');
         setPrice('');
         setPlateprice('');
-        setQuantity('0');
+        setQuantity('');
         setImage1(false);
         setImage2(false);
         setImage3(false);
@@ -511,7 +511,7 @@ const Add = ({token}) => {
           brandName: brand.brandName,
           models: brand.models.map(model => ({
             modelName: model.modelName,
-            coverCount: 0
+            coverCount: ""
           }))
         })));
         setCustomizable(false);
@@ -853,7 +853,7 @@ const Add = ({token}) => {
                             </label>
                             <input
                               type='number'
-                              min='0'
+                              min=''
                               value={model.coverCount}
                               onChange={(e) => {
                                 const newData = [...phoneBrandData];

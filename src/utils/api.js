@@ -15,6 +15,7 @@ import { getApiUrl } from '../config/api';
 const getAuthHeaders = (token) => {
   return {
     token: token,
+    Authorization: `Bearer ${token}`,
     'Content-Type': 'application/json',
   };
 };
@@ -27,6 +28,7 @@ const getAuthHeaders = (token) => {
 const getMultipartHeaders = (token) => {
   return {
     token: token,
+    Authorization: `Bearer ${token}`,
   };
 };
 

@@ -199,7 +199,7 @@ const Users = ({ token }) => {
                                         <p className="font-semibold text-gray-900">
                                           {formatCurrency(order.totalAmount)}
                                         </p>
-                                        <span className={`px-2 py-1 text-xs rounded-full ${getStatusColor(order.status)}`}>
+                                        <span className={`px-2 py-1 text-xs rounded-full ${getStatusColorClass(order.status)}`}>
                                           {order.status}
                                         </span>
                                       </div>

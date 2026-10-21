@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from 'react';
+import axios from 'axios';
 import { toast } from 'react-toastify';
 import api from '../utils/api';
 import API_ENDPOINTS from '../config/api';
 import { BLOG_STATUS, BLOG_CATEGORIES } from '../utils/constants';
+import { backendUrl } from '../App';
 
 const BlogsRich = ({ token }) => {
   const [blogs, setBlogs] = useState([]);

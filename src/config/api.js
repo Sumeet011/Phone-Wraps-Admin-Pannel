@@ -3,7 +3,7 @@
  * Centralized API endpoint definitions for the admin panel
  */
 
-const API_BASE_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:3000';
+const API_BASE_URL = (import.meta.env.VITE_BACKEND_URL || 'http://localhost:4000').replace(/\/+$/, '');
 
 // API Endpoints
 export const API_ENDPOINTS = {
@@ -89,6 +89,11 @@ export const API_ENDPOINTS = {
   SITE_SETTINGS: {
     GET: '/api/site-settings',
     UPDATE: '/api/site-settings',
+  },
+
+  PRODUCT_DETAIL_SECTION: {
+    GET: '/api/product-detail-section',
+    UPDATE: '/api/product-detail-section',
   },
 
   // Collection Tooltip endpoints

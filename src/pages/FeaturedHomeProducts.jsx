@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
+import axios from 'axios';
 import { toast } from 'react-toastify';
 import api from '../utils/api';
 import API_ENDPOINTS from '../config/api';
+import { backendUrl } from '../App';
 
 const FeaturedHomeProducts = ({ token }) => {
   const [products, setProducts] = useState([]);

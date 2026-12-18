@@ -16,6 +16,7 @@ import SuggestedProducts from './pages/SuggestedProducts'
 import FeaturedHomeProducts from './pages/FeaturedHomeProducts'
 import Testimonials from './pages/Testimonials'
 import ProductDetailSection from './pages/ProductDetailSection'
+import ProductFilters from './pages/ProductFilters'
 import Users from './pages/Users'
 import Login from './components/Login'
 import { ToastContainer } from 'react-toastify'
@@ -66,6 +67,7 @@ const App = () => {
                 <Route path='/featured-home-products' element={<FeaturedHomeProducts token={token} />} />
                 <Route path='/testimonials' element={<Testimonials token={token} />} />
                 <Route path='/product-detail-section' element={<ProductDetailSection token={token} />} />
+                <Route path='/product-filters' element={<ProductFilters token={token} />} />
                 <Route path='/users' element={<Users token={token} />} />
               </Routes>
             </div>

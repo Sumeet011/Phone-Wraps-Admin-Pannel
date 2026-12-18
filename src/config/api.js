@@ -96,6 +96,11 @@ export const API_ENDPOINTS = {
     UPDATE: '/api/product-detail-section',
   },
 
+  PRODUCT_FILTERS: {
+    GET: '/api/product-filters',
+    UPDATE: '/api/product-filters',
+  },
+
   // Collection Tooltip endpoints
   COLLECTION_TOOLTIPS: {
     LIST: '/api/collection-tooltips',
